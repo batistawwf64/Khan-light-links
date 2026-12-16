@@ -1,0 +1,2 @@
+OSKOLKHAN-LINKS	1
+manifest	747545eabfc8ff0723c998160be2d0136642e706ab42ba123443fad07925dc81	https://github.com/batistawwf64/Khan-light-engines/releases/download/manifest/manifest.txt
